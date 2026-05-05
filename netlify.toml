@@ -1,4 +1,5 @@
 [build]
+  command = "npm run build"
   publish = "."
   functions = "netlify/functions"
 
@@ -11,4 +12,3 @@
   from = "/api/admin"
   to = "/.netlify/functions/admin"
   status = 200
-
