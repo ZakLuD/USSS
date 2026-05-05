@@ -823,11 +823,12 @@
         renderTokens();
         setSyncStatus(`Обновлено: ${new Date().toLocaleTimeString('ru-RU')}`);
       } catch (error) {
+        const message = formatError(error);
         if (!options.silent) {
-          setEmptyText('Не удалось загрузить данные');
-          showToast(formatError(error), 'error');
+          setEmptyText(`Не удалось загрузить данные: ${message}`);
+          showToast(message, 'error');
         }
-        setSyncStatus('Ошибка обновления');
+        setSyncStatus(`Ошибка: ${message}`);
       } finally {
         state.isLoadingTokens = false;
       }
