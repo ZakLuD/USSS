@@ -131,12 +131,14 @@ tokens-audit
 Настройки:
 
 ```text
-Build command: npm run build
+Build command: echo Static site ready
 Publish directory: .
 Functions directory: netlify/functions
 ```
 
 `Functions directory` уже прописан в `netlify.toml`.
+
+Важно: строка `Site configuration -> Environment variables` не должна быть в `Publish directory`, `Base directory`, `Build command` или `Functions directory`. Это просто путь в интерфейсе Netlify, куда нужно зайти мышкой, чтобы добавить переменную `APPS_SCRIPT_URL`.
 
 ## 8. Добавь переменную в Netlify
 
@@ -233,4 +235,3 @@ Who has access: Anyone
 ```text
 Deploy -> Manage deployments -> Edit -> Version -> New version -> Deploy
 ```
-

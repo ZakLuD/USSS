@@ -4,10 +4,6 @@
   "private": true,
   "scripts": {
     "dev": "netlify dev",
-    "build": "echo \"Static site\""
-  },
-  "devDependencies": {
-    "netlify-cli": "^17.38.1"
+    "build": "echo \"Static site ready\""
   }
 }
-
